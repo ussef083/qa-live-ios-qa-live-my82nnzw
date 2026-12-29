@@ -1,2 +1,9 @@
-# qa-live-ios-qa-live-my82nnzw
-QA live iOS SwiftUI vault app fixture
+# QA iOS Vault
+
+Production-like SwiftUI iOS app with Keychain-backed sessions, async auth client and vault list UI.
+
+## Features
+
+- Email/password login with validation and loading state
+- Keychain storage with ThisDeviceOnly accessibility
+- Face ID usage description prepared for biometric gate
